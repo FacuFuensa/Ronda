@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/ronda-game/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/ronda-game",
+      "destination": "/ronda-game/index.html",
+      "permanent": false
+    }
+  ]
+}
